@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+
+
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#FF9800</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#BDBDBD</color>
+    <color name="white">#FFFFFF</color>
+    <!-- Colores para botones -->
+    <color name="button_calculate_start">#4CAF50</color>
+    <color name="button_calculate_end">#388E3C</color>
+
+    <color name="button_clear_start">#FF9800</color>
+    <color name="button_clear_end">#F57C00</color>
+
+    <color name="button_exit_start">#F44336</color>
+    <color name="button_exit_end">#D32F2F</color>
+
+    <!-- Colores para fondos -->
+    <color name="background_start">#E3F2FD</color>
+    <color name="background_end">#FFFFFF</color>
+
+    <color name="header_start">#1976D2</color>
+    <color name="header_end">#0D47A1</color>
+</resources>
